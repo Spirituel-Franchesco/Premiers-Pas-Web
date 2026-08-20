@@ -1,1 +1,7 @@
+# Ce fichier dit a Netlify : peu importe l'URL demandee, ne reponds jamais 404
+# sers toujours index.html, et laisse React Router decider quoi afficher
+# C'est le fix standard pour toute SPA deployee sur Netlify
+
+# Ctrl+Shift+P → tape "Save without Formatting"
+
 /*    /index.html   200
