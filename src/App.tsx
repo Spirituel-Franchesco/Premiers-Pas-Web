@@ -1,9 +1,10 @@
-function App() {
+import Navigation from "./components/Navigation";
+import react from "react";
+
+export default function App() {
   return (
-    <div>
-      <h1>React + TypeScript</h1>
-    </div>
+    <>
+      <Navigation />
+    </>
   );
 }
-
-export default App;
