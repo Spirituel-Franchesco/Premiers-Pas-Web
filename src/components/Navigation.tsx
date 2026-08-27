@@ -16,16 +16,10 @@ export const Navigation: React.FC = () => {
   return (
     <BrowserRouter>
       <Routes>
-        <Route
-          path="/"
-          element={
-            <SplashScreen redirectTo="/onboarding" message="Premiers Pas" />
-          }
-        />
+        <Route path="/" element={<SplashScreen redirectTo="/onboarding" />} />
         <Route path="/onboarding" element={<OnboardingScreen />} />
         <Route path="/home" element={<HomeScreen />} />
         <Route path="/climate" element={<ClimateScreen />} />
-        <Route path="/onboarding" element={<OnboardingScreen />} />
         <Route path="/home" element={<HomeScreen />} />
         <Route path="/climate" element={<ClimateScreen />} />
         <Route path="/daily-life" element={<DailyLifeScreen />} />
