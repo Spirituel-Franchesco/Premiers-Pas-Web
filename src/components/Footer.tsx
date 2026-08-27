@@ -28,7 +28,7 @@ const Footer = () => {
         </button>
       </nav>
       <p className="text-xs text-gray-400 mt-2">
-        2023 My App. All rights reserved.
+        2026 Premiers Pas. All rights reserved.
       </p>
     </footer>
   );
