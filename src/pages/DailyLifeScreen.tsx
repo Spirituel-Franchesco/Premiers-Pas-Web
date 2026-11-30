@@ -1,9 +1,9 @@
+import { useTranslation } from "react-i18next";
+import ModuleStub from "../components/ModuleStub";
+
 const DailyLifeScreen = () => {
-  return (
-    <div>
-      <h1 className="text-2xl font-bold text-yellow-500">Daily Life Screen</h1>
-    </div>
-  );
+  const { t } = useTranslation();
+  return <ModuleStub title={t("daily.title")} subtitle={t("home.modules.dailySub")} emoji="🏪" />;
 };
 
 export default DailyLifeScreen;

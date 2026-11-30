@@ -1,9 +1,9 @@
+import { useTranslation } from "react-i18next";
+import ModuleStub from "../components/ModuleStub";
+
 const TransportScreen = () => {
-  return (
-    <div>
-      <h1 className="text-2xl font-bold text-yellow-500">Transport Screen</h1>
-    </div>
-  );
+  const { t } = useTranslation();
+  return <ModuleStub title={t("transport.title")} subtitle={t("transport.subtitle")} emoji="🚌" />;
 };
 
 export default TransportScreen;

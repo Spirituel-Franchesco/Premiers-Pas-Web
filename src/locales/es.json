@@ -1,0 +1,282 @@
+{
+  "onboarding": {
+    "welcome": "¡Bienvenido!",
+    "chooseLanguage": "Elige tu idioma",
+    "chooseCity": "Elige tu ciudad",
+    "continue": "Continuar",
+    "start": "Empezar",
+    "back": "← Volver"
+  },
+  "cities": {
+    "quebec": "Ciudad de Quebec",
+    "levis": "Lévis",
+    "montreal": "Montreal"
+  },
+  "home": {
+    "welcome": "Bienvenido",
+    "modules": {
+      "transport": "Transporte",
+      "transportSub": "Tarifas, Guías...",
+      "daily": "Vida diaria",
+      "dailySub": "Servicios cercanos",
+      "health": "Salud",
+      "healthSub": "RAMQ, CLSC, clínicas",
+      "vocabulary": "Vocabulario",
+      "vocabularySub": "Expresiones de Quebec",
+      "climate": "Clima",
+      "climateSub": "Guía estacional",
+      "admin": "Trámites administrativos",
+      "adminSub": "SIN, RAMQ, permisos"
+    },
+    "changeCity": "Cambiar de ciudad"
+  },
+  "admin": {
+    "title": "Trámites administrativos",
+    "subtitle": "Completa tus trámites esenciales",
+    "progress": "completados",
+    "congrats": "¡Felicidades! ¡Todos tus trámites están completados!",
+    "status": {
+      "completed": "Completado",
+      "inProgress": "En curso",
+      "notStarted": "No iniciado"
+    },
+    "completedOn": "Completado el",
+    "start": "Comenzar >",
+    "details": "Ver detalles >",
+    "steps": {
+      "nas": {
+        "title": "Número de Seguro Social (NAS)",
+        "description": "Debe hacerse en los primeros 3 días. Visita Service Canada.",
+        "link": "https://www.canada.ca/fr/emploi-developpement-social/services/numero-assurance-sociale.html"
+      },
+      "ramq": {
+        "title": "Tarjeta de seguro médico (RAMQ)",
+        "description": "Período de espera de 3 meses. Regístrate al llegar.",
+        "link": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie"
+      },
+      "bank": {
+        "title": "Apertura de cuenta bancaria",
+        "description": "Abre una cuenta en un banco canadiense (TD, RBC, Desjardins...)",
+        "link": "https://cba.ca/article/services-bancaires-pour-nouveaux-arrivants-au-canada"
+      },
+      "license": {
+        "title": "Licencia de conducir de Quebec",
+        "description": "Canjea tu licencia extranjera en la SAAQ en 6 meses.",
+        "link": "https://saaq.gouv.qc.ca/touristes-nouveaux-arrivants/nouveaux-arrivants/faire-reconnaitre-permis-conduire"
+      },
+      "housing": {
+        "title": "Inscripción en contrato de vivienda",
+        "description": "Encuentra una vivienda adaptada a tus necesidades en Quebec.",
+        "link": "https://www.quebec.ca/immigration/installer-integrer"
+      }
+    }
+  },
+  "transport": {
+    "title": "Transporte",
+    "subtitle": "Todo sobre el transporte público",
+    "network": "Red",
+    "phone": "Teléfono",
+    "website": "Sitio web",
+    "fares": "Tarifas",
+    "fare_adult": "Adulto",
+    "fare_reduced": "Reducido",
+    "fare_monthly": "Mensual",
+    "tips": "Consejos prácticos",
+    "loading": "Cargando...",
+    "error": "No se pueden cargar los datos",
+    "menu": {
+      "fares": "Tarifas",
+      "faresSub": "Ver precios RTC",
+      "faresSub_prefix": "Ver precios",
+      "guides": "Guías",
+      "guidesSub": "Cómo usar el autobús",
+      "itinerary": "Itinerarios",
+      "itinerarySub": "Planificar un viaje",
+      "stations": "Estaciones",
+      "stationsSub": "Encontrar cerca de mí"
+    },
+    "itinerary": {
+      "title": "Planificar un itinerario",
+      "open": "Abrir en Google Maps"
+    },
+    "stations": {
+      "title": "Estaciones y paradas",
+      "locating": "Localizando...",
+      "error": "No se puede obtener tu ubicación",
+      "open": "Ver paradas oficiales",
+      "permission": "Permiso de ubicación denegado",
+      "permissionTitle": "Permiso denegado",
+      "permissionMsg": "Activa la ubicación para encontrar paradas cercanas."
+    }
+  },
+  "climate": {
+    "title": "Clima & Tiempo",
+    "subtitle": "Guía estacional de Quebec",
+    "seasons": "Las estaciones",
+    "currentTemp": "Temperatura actual",
+    "tips": "Consejos de vestimenta",
+    "winter": "Invierno",
+    "spring": "Primavera",
+    "summer": "Verano",
+    "fall": "Otoño",
+    "winterDesc": "Diciembre a marzo. Temperaturas entre -30°C y -5°C. Nieve abundante.",
+    "springDesc": "Abril a mayo. Temperaturas entre 5°C y 15°C. Lluvia frecuente.",
+    "summerDesc": "Junio a agosto. Temperaturas entre 20°C y 35°C. Caluroso y húmedo.",
+    "fallDesc": "Septiembre a noviembre. Temperaturas entre 5°C y 20°C. Follaje colorido.",
+    "tempRange": {
+      "cold": "Muy frío (-25°C y menos)",
+      "cool": "Frío (entre -25°C y 0°C)",
+      "mild": "Templado (entre 0°C y 15°C)",
+      "warm": "Cálido (15°C y más)"
+    },
+    "clothing": {
+      "cold": "Abrigo de invierno, botas aisladas, tuque, bufanda, mitones, ropa interior térmica",
+      "cool": "Abrigo cálido, botas de invierno, tuque, bufanda y guantes",
+      "mild": "Chaqueta ligera o impermeable, suéter cálido",
+      "warm": "Camiseta, shorts o vestido ligero, gafas de sol"
+    },
+    "loading": "Cargando...",
+    "error": "No se puede cargar el clima"
+  },
+  "health": {
+    "title": "Salud",
+    "subtitle": "Sistema de salud de Quebec",
+    "ramq": "Guía RAMQ",
+    "ramqSub": "Guía de seguro médico",
+    "ramqDelay": "Período de espera",
+    "ramqPhone": "Teléfono RAMQ",
+    "ramqWebsite": "Sitio web RAMQ",
+    "ramqTips": "Consejos importantes",
+    "clsc": "Encontrar un CLSC",
+    "clscSub": "CLSC cerca de mí",
+    "clinic": "Clínica sin cita",
+    "clinicSub": "Clínica cerca de mí",
+    "infoSante": "Info-Santé 811",
+    "infoSanteSub": "Consejo de enfermería gratuito 24/7",
+    "infoSanteCall": "Llamar al 811",
+    "openMaps": "Abrir en Google Maps",
+    "locating": "Localizando...",
+    "locationError": "No se puede obtener tu ubicación",
+    "locationPermission": "Permiso de ubicación denegado",
+    "loading": "Cargando...",
+    "error": "No se pueden cargar los datos"
+  },
+  "vocabulary": {
+    "title": "Vocabulario quebequense",
+    "search": "Buscar una expresión...",
+    "empty": "No se encontró ninguna expresión",
+    "favorites": "Mis favoritos"
+  },
+  "daily": {
+    "title": "Vida Cotidiana",
+    "services": "Servicios cercanos",
+    "grocery": "Supermercado",
+    "pharmacy": "Farmacia",
+    "bank": "Banco",
+    "restaurant": "Restaurante",
+    "leisure": "Ocio",
+    "historical": "Lugares por descubrir",
+    "openMaps": "Ver en Google Maps"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "language": "Idioma",
+    "city": "Ciudad",
+    "theme": "Apariencia",
+    "dark": "Tema oscuro",
+    "light": "Tema claro",
+    "about": "Acerca de",
+    "restart": "Reiniciar la bienvenida"
+  },
+  "guides": {
+    "title": "Guías",
+    "subtitle": "Cómo usar Premiers Pas",
+    "welcome": {
+      "title": "Bienvenido a Premiers Pas",
+      "description": "Premiers Pas es una app diseñada para ayudar a los recién llegados a Quebec a integrarse fácilmente en su nueva vida.",
+      "point1": "La app está disponible en francés, inglés y español",
+      "point2": "Toda la información está adaptada a tu ciudad",
+      "point3": "No se requiere conexión para algunas funcionalidades",
+      "point4": "Tus preferencias se guardan automáticamente"
+    },
+    "navigation": {
+      "title": "Cómo navegar",
+      "description": "La app está organizada en módulos accesibles desde la pantalla de inicio.",
+      "point1": "Inicio: accede a todos los módulos desde la cuadrícula principal",
+      "point2": "Guías: este manual de usuario que estás leyendo ahora mismo",
+      "point3": "Ajustes: cambia tu idioma, ciudad y tema de la app",
+      "point4": "Cada módulo tiene un botón ← para volver al inicio"
+    },
+    "admin": {
+      "title": "Módulo Trámites",
+      "description": "Este módulo te guía en los trámites administrativos esenciales a tu llegada a Quebec.",
+      "point1": "NAS: tu número de seguro social, indispensable para trabajar",
+      "point2": "RAMQ: tu seguro médico provincial",
+      "point3": "Banco: abrir una cuenta bancaria en Canadá",
+      "point4": "Marca cada paso completado para seguir tu progreso"
+    },
+    "transport": {
+      "title": "Módulo Transporte",
+      "description": "Este módulo te ayuda a usar el transporte público de tu ciudad.",
+      "point1": "Tarifas: consulta los precios de los billetes según tu red",
+      "point2": "Guías: consejos prácticos para usar el autobús",
+      "point3": "Itinerarios: planifica tus viajes a través de Google Maps",
+      "point4": "Estaciones: encuentra las paradas más cercanas a ti"
+    },
+    "climate": {
+      "title": "Módulo Clima",
+      "description": "Este módulo te informa sobre el clima y las estaciones en Quebec.",
+      "point1": "Temperatura actual de tu ciudad en tiempo real",
+      "point2": "Consejos de ropa adaptados a la temperatura",
+      "point3": "Descripción de las 4 estaciones de Quebec",
+      "point4": "Los inviernos pueden bajar hasta -30°C, ¡prepárate!"
+    },
+    "health": {
+      "title": "Módulo Salud",
+      "description": "Este módulo te ayuda a navegar por el sistema de salud de Quebec.",
+      "point1": "RAMQ: información sobre tu seguro médico y período de espera",
+      "point2": "CLSC: encuentra el centro de salud comunitario más cercano",
+      "point3": "Clínica: localiza una clínica sin cita previa cerca de ti",
+      "point4": "811: Info-Santé, disponible 24/7 para consejos médicos"
+    },
+    "vocabulary": {
+      "title": "Módulo Vocabulario",
+      "description": "Este módulo te enseña expresiones quebequenses para integrarte mejor.",
+      "point1": "Navega las expresiones por categoría: transporte, comida, emociones...",
+      "point2": "Usa la búsqueda para encontrar una expresión rápidamente",
+      "point3": "Agrega tus expresiones favoritas con la estrella ⭐",
+      "point4": "Las definiciones y ejemplos están disponibles en tu idioma"
+    },
+    "daily": {
+      "title": "Módulo Vida Cotidiana",
+      "description": "Este módulo te ayuda a encontrar servicios esenciales y descubrir tu ciudad.",
+      "point1": "Servicios GPS: encuentra supermercados, farmacias, bancos y restaurantes cercanos",
+      "point2": "Haz clic en un servicio para abrirlo en Google Maps",
+      "point3": "Lugares por descubrir: explora los sitios históricos de tu ciudad",
+      "point4": "Haz clic en un lugar para obtener indicaciones en Google Maps"
+    },
+    "settings": {
+      "title": "Módulo Ajustes",
+      "description": "Este módulo te permite personalizar tu experiencia en la app.",
+      "point1": "Idioma: cambia la app a francés, inglés o español",
+      "point2": "Ciudad: cambia tu ciudad para adaptar la información",
+      "point3": "Tema: activa el modo oscuro para una mejor experiencia nocturna",
+      "point4": "Tus preferencias se guardan automáticamente"
+    }
+  },
+  "nav": {
+    "home": "Inicio",
+    "explore": "Explorar",
+    "guides": "Guías",
+    "settings": "Configuración"
+  },
+  "splash": {
+    "tagline": "Bienvenido a Quebec"
+  },
+  "common": {
+    "back": "Volver",
+    "comingSoon": "Próximamente",
+    "comingSoonText": "Este módulo llegará a la versión web. Mientras tanto, ya está disponible en la app móvil.",
+    "rights": "Todos los derechos reservados."
+  }
+}

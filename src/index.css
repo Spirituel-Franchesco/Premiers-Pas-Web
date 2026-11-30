@@ -1,8 +1,30 @@
 @import "tailwindcss";
 @plugin "daisyui" {
-  themes: all;
+  themes: light --default, dark;
+}
+
+/* `dark:` s'active quand <html data-theme="dark"> (géré par PreferencesProvider) */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/* Palette et typo reprises de styles/colors.js et typography.js (mobile) */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand: #0b5394;
+  --color-brand-dark: #083d6e;
+  --color-brand-light: #5b9bd5;
+  --color-accent: #f4a261;
+  --color-coral: #e76f51;
+  --color-health: #2a9d8f;
+  --color-alert: #f4b942;
+  --color-emergency: #e63946;
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 font-sans text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100;
 }

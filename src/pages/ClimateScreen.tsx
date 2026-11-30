@@ -1,9 +1,9 @@
+import { useTranslation } from "react-i18next";
+import ModuleStub from "../components/ModuleStub";
+
 const ClimateScreen = () => {
-  return (
-    <div>
-      <h1 className="text-2xl font-bold text-yellow-500">Climate Screen</h1>
-    </div>
-  );
+  const { t } = useTranslation();
+  return <ModuleStub title={t("climate.title")} subtitle={t("climate.subtitle")} emoji="❄️" />;
 };
 
 export default ClimateScreen;

@@ -1,9 +1,9 @@
+import { useTranslation } from "react-i18next";
+import ModuleStub from "../components/ModuleStub";
+
 const GuidesScreen = () => {
-  return (
-    <div>
-      <h1 className="text-2xl font-bold text-yellow-500">Guides Screen</h1>
-    </div>
-  );
+  const { t } = useTranslation();
+  return <ModuleStub title={t("guides.title")} subtitle={t("guides.subtitle")} emoji="📚" />;
 };
 
 export default GuidesScreen;

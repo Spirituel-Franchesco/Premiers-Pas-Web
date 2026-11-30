@@ -1,9 +1,9 @@
+import { useTranslation } from "react-i18next";
+import ModuleStub from "../components/ModuleStub";
+
 const VocabularyScreen = () => {
-  return (
-    <div>
-      <h1 className="text-2xl font-bold text-yellow-500">Vocabulary Screen</h1>
-    </div>
-  );
+  const { t } = useTranslation();
+  return <ModuleStub title={t("vocabulary.title")} subtitle={t("home.modules.vocabularySub")} emoji="💬" />;
 };
 
 export default VocabularyScreen;

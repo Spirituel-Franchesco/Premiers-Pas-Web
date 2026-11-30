@@ -1,0 +1,282 @@
+{
+  "onboarding": {
+    "welcome": "Welcome!",
+    "chooseLanguage": "Choose your language",
+    "chooseCity": "Choose your city",
+    "continue": "Continue",
+    "start": "Get Started",
+    "back": "← Back"
+  },
+  "cities": {
+    "quebec": "Quebec City",
+    "levis": "Lévis",
+    "montreal": "Montreal"
+  },
+  "home": {
+    "welcome": "Welcome",
+    "modules": {
+      "transport": "Transport",
+      "transportSub": "Fares, Guides...",
+      "daily": "Daily Life",
+      "dailySub": "Nearby Services",
+      "health": "Health",
+      "healthSub": "RAMQ, CLSC, clinics",
+      "vocabulary": "Vocabulary",
+      "vocabularySub": "Quebec expressions",
+      "climate": "Climate",
+      "climateSub": "Seasonal guide",
+      "admin": "Admin Steps",
+      "adminSub": "SIN, RAMQ, permits"
+    },
+    "changeCity": "Change city"
+  },
+  "admin": {
+    "title": "Administrative Steps",
+    "subtitle": "Complete your essential steps",
+    "progress": "completed",
+    "congrats": "Congratulations! All your steps are completed!",
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "notStarted": "Not Started"
+    },
+    "completedOn": "Completed on",
+    "start": "Start >",
+    "details": "View details >",
+    "steps": {
+      "nas": {
+        "title": "Social Insurance Number (SIN)",
+        "description": "Must be done within the first 3 days. Visit Service Canada.",
+        "link": "https://www.canada.ca/en/employment-social-development/services/sin.html"
+      },
+      "ramq": {
+        "title": "Health Insurance Card (RAMQ)",
+        "description": "3-month waiting period. Register as soon as you arrive.",
+        "link": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance"
+      },
+      "bank": {
+        "title": "Open a Bank Account",
+        "description": "Open an account at a Canadian bank (TD, RBC, Desjardins...)",
+        "link": "https://cba.ca/article/services-bancaires-pour-nouveaux-arrivants-au-canada"
+      },
+      "license": {
+        "title": "Quebec Driver's License",
+        "description": "Exchange your foreign license at SAAQ within 6 months.",
+        "link": "https://saaq.gouv.qc.ca/touristes-nouveaux-arrivants/nouveaux-arrivants/faire-reconnaitre-permis-conduire"
+      },
+      "housing": {
+        "title": "Housing Lease Registration",
+        "description": "Find housing that suits your needs in Quebec.",
+        "link": "https://www.quebec.ca/immigration/installer-integrer"
+      }
+    }
+  },
+  "transport": {
+    "title": "Transport",
+    "subtitle": "All about public transit",
+    "network": "Network",
+    "phone": "Phone",
+    "website": "Website",
+    "fares": "Fares",
+    "fare_adult": "Adult",
+    "fare_reduced": "Reduced",
+    "fare_monthly": "Monthly",
+    "tips": "Practical Tips",
+    "loading": "Loading...",
+    "error": "Unable to load data",
+    "menu": {
+      "fares": "Fares",
+      "faresSub": "See RTC prices",
+      "faresSub_prefix": "See prices",
+      "guides": "Guides",
+      "guidesSub": "How to use the bus",
+      "itinerary": "Itineraries",
+      "itinerarySub": "Plan a trip",
+      "stations": "Stations",
+      "stationsSub": "Find near me"
+    },
+    "itinerary": {
+      "title": "Plan an itinerary",
+      "open": "Open in Google Maps"
+    },
+    "stations": {
+      "title": "Stations and stops",
+      "locating": "Locating...",
+      "error": "Unable to get your location",
+      "open": "View official stops",
+      "permission": "Location permission denied",
+      "permissionTitle": "Permission denied",
+      "permissionMsg": "Enable location to find nearby stops."
+    }
+  },
+  "climate": {
+    "title": "Climate & Weather",
+    "subtitle": "Quebec Seasonal Guide",
+    "seasons": "The Seasons",
+    "currentTemp": "Current Temperature",
+    "tips": "Clothing Tips",
+    "winter": "Winter",
+    "spring": "Spring",
+    "summer": "Summer",
+    "fall": "Fall",
+    "winterDesc": "December to March. Temperatures between -30°C and -5°C. Heavy snow.",
+    "springDesc": "April to May. Temperatures between 5°C and 15°C. Frequent rain.",
+    "summerDesc": "June to August. Temperatures between 20°C and 35°C. Hot and humid.",
+    "fallDesc": "September to November. Temperatures between 5°C and 20°C. Colorful foliage.",
+    "tempRange": {
+      "cold": "Very cold (-25°C and below)",
+      "cool": "Cold (between -25°C and 0°C)",
+      "mild": "Mild (between 0°C and 15°C)",
+      "warm": "Warm (15°C and above)"
+    },
+    "clothing": {
+      "cold": "Winter coat, insulated boots, tuque, scarf, mittens, thermal underwear",
+      "cool": "Warm coat, winter boots, tuque, scarf and gloves",
+      "mild": "Light jacket or raincoat, warm sweater",
+      "warm": "T-shirt, shorts or light dress, sunglasses"
+    },
+    "loading": "Loading...",
+    "error": "Unable to load weather"
+  },
+  "health": {
+    "title": "Health",
+    "subtitle": "Quebec Health System",
+    "ramq": "RAMQ Guide",
+    "ramqSub": "Health insurance guide",
+    "ramqDelay": "Waiting period",
+    "ramqPhone": "RAMQ Phone",
+    "ramqWebsite": "RAMQ Website",
+    "ramqTips": "Important Tips",
+    "clsc": "Find a CLSC",
+    "clscSub": "CLSC near me",
+    "clinic": "Walk-in Clinic",
+    "clinicSub": "Clinic near me",
+    "infoSante": "Info-Santé 811",
+    "infoSanteSub": "Free nurse advice 24/7",
+    "infoSanteCall": "Call 811",
+    "openMaps": "Open in Google Maps",
+    "locating": "Locating...",
+    "locationError": "Unable to get your location",
+    "locationPermission": "Location permission denied",
+    "loading": "Loading...",
+    "error": "Unable to load data"
+  },
+  "vocabulary": {
+    "title": "Quebec vocabulary",
+    "search": "Search an expression...",
+    "empty": "No expression found",
+    "favorites": "My favorites"
+  },
+  "daily": {
+    "title": "Daily Life",
+    "services": "Nearby Services",
+    "grocery": "Grocery",
+    "pharmacy": "Pharmacy",
+    "bank": "Bank",
+    "restaurant": "Restaurant",
+    "leisure": "Leisure",
+    "historical": "Places to Discover",
+    "openMaps": "View on Google Maps"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "city": "City",
+    "theme": "Appearance",
+    "dark": "Dark mode",
+    "light": "Light mode",
+    "about": "About",
+    "restart": "Restart onboarding"
+  },
+  "guides": {
+    "title": "Guides",
+    "subtitle": "How to use Premiers Pas",
+    "welcome": {
+      "title": "Welcome to Premiers Pas",
+      "description": "Premiers Pas is an app designed to help newcomers to Quebec easily integrate into their new life.",
+      "point1": "The app is available in French, English and Spanish",
+      "point2": "All information is adapted to your city",
+      "point3": "No connection required for some features",
+      "point4": "Your preferences are saved automatically"
+    },
+    "navigation": {
+      "title": "How to navigate",
+      "description": "The app is organized in modules accessible from the home screen.",
+      "point1": "Home: access all modules from the main grid",
+      "point2": "Guides: this user manual you are reading right now",
+      "point3": "Settings: change your language, city and app theme",
+      "point4": "Each module has a ← button to go back to home"
+    },
+    "admin": {
+      "title": "Steps Module",
+      "description": "This module guides you through the essential administrative steps upon arrival in Quebec.",
+      "point1": "SIN: your social insurance number, essential for working",
+      "point2": "RAMQ: your provincial health insurance",
+      "point3": "Bank: open a bank account in Canada",
+      "point4": "Check each completed step to track your progress"
+    },
+    "transport": {
+      "title": "Transport Module",
+      "description": "This module helps you use public transit in your city.",
+      "point1": "Fares: check ticket prices for your network",
+      "point2": "Guides: practical tips for using the bus",
+      "point3": "Itineraries: plan your trips via Google Maps",
+      "point4": "Stations: find the nearest stops to you"
+    },
+    "climate": {
+      "title": "Climate Module",
+      "description": "This module informs you about the weather and seasons in Quebec.",
+      "point1": "Current temperature of your city in real time",
+      "point2": "Clothing advice adapted to the temperature",
+      "point3": "Description of the 4 Quebec seasons",
+      "point4": "Winters can drop to -30°C, be prepared!"
+    },
+    "health": {
+      "title": "Health Module",
+      "description": "This module helps you navigate the Quebec health system.",
+      "point1": "RAMQ: info on your health insurance and waiting period",
+      "point2": "CLSC: find the nearest community health center",
+      "point3": "Clinic: locate a walk-in clinic near you",
+      "point4": "811: Info-Santé, available 24/7 for medical advice"
+    },
+    "vocabulary": {
+      "title": "Vocabulary Module",
+      "description": "This module teaches you Quebec expressions to better integrate.",
+      "point1": "Browse expressions by category: transport, food, emotions...",
+      "point2": "Use search to find an expression quickly",
+      "point3": "Add your favorite expressions to favorites with the star ⭐",
+      "point4": "Definitions and examples are available in your language"
+    },
+    "daily": {
+      "title": "Daily Life Module",
+      "description": "This module helps you find essential services and discover your city.",
+      "point1": "GPS services: find nearby grocery stores, pharmacies, banks and restaurants",
+      "point2": "Click on a service to open it in Google Maps",
+      "point3": "Places to discover: explore the historic sites of your city",
+      "point4": "Click on a place to get directions in Google Maps"
+    },
+    "settings": {
+      "title": "Settings Module",
+      "description": "This module lets you customize your experience in the app.",
+      "point1": "Language: change the app to French, English or Spanish",
+      "point2": "City: change your city to adapt the information",
+      "point3": "Theme: enable dark mode for a better night experience",
+      "point4": "Your preferences are saved automatically"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "guides": "Guides",
+    "settings": "Settings"
+  },
+  "splash": {
+    "tagline": "Welcome to Quebec"
+  },
+  "common": {
+    "back": "Back",
+    "comingSoon": "Coming soon",
+    "comingSoonText": "This module is coming to the web version. In the meantime, it is already available in the mobile app.",
+    "rights": "All rights reserved."
+  }
+}

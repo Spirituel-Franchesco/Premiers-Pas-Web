@@ -1,35 +1,13 @@
-import { useNavigate } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
+// La navigation (Accueil / Guides / Réglages) vit maintenant dans AppLayout ;
+// le footer garde seulement la mention de droits.
 const Footer = () => {
-  // CORRECTION : Déclaré à l'intérieur du composant
-  const navigate = useNavigate();
+  const { t } = useTranslation();
 
   return (
-    // CORRECTION : Ajout du fond gris foncé pour bloquer la couleur
-    <footer className="bg-[#262930] text-white py-4 w-full flex flex-col items-center">
-      <nav className="flex justify-around w-full max-w-xl px-4">
-        <button
-          className="hover:text-yellow-400 transition-colors"
-          onClick={() => navigate("/")}
-        >
-          Home
-        </button>
-        <button
-          className="hover:text-yellow-400 transition-colors"
-          onClick={() => navigate("/guides")}
-        >
-          Guides
-        </button>
-        <button
-          className="hover:text-yellow-400 transition-colors"
-          onClick={() => navigate("/settings")}
-        >
-          Settings
-        </button>
-      </nav>
-      <p className="text-xs text-gray-400 mt-2">
-        2026 Premiers Pas. All rights reserved.
-      </p>
+    <footer className="px-2 text-center text-xs text-slate-400 md:text-left dark:text-slate-500">
+      © 2026 Premiers Pas. {t("common.rights")}
     </footer>
   );
 };
