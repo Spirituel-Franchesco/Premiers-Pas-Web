@@ -165,7 +165,24 @@
     "title": "Vocabulaire québécois",
     "search": "Rechercher une expression...",
     "empty": "Aucune expression trouvée",
-    "favorites": "Mes favoris"
+    "favorites": "Mes favoris",
+    "categories": {
+      "all": "Tout",
+      "expressions": "Expressions",
+      "transport": "Transport",
+      "nourriture": "Nourriture",
+      "quotidien": "Quotidien",
+      "emotions": "Émotions"
+    },
+    "loading": "Chargement des expressions...",
+    "error": "Impossible de charger les expressions. Vérifie ta connexion et réessaie.",
+    "retry": "Réessayer",
+    "count_one": "{{count}} expression",
+    "count_other": "{{count}} expressions",
+    "listen": "Écouter la prononciation",
+    "addFavorite": "Ajouter aux favoris",
+    "removeFavorite": "Retirer des favoris",
+    "emptyFavorites": "Tu n'as pas encore de favoris. Touche l'étoile ☆ d'une expression pour l'ajouter."
   },
   "daily": {
     "title": "Vie Quotidienne",

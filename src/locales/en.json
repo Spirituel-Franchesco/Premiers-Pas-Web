@@ -165,7 +165,24 @@
     "title": "Quebec vocabulary",
     "search": "Search an expression...",
     "empty": "No expression found",
-    "favorites": "My favorites"
+    "favorites": "My favorites",
+    "categories": {
+      "all": "All",
+      "expressions": "Expressions",
+      "transport": "Transport",
+      "nourriture": "Food",
+      "quotidien": "Everyday",
+      "emotions": "Emotions"
+    },
+    "loading": "Loading expressions...",
+    "error": "Could not load expressions. Check your connection and try again.",
+    "retry": "Try again",
+    "count_one": "{{count}} expression",
+    "count_other": "{{count}} expressions",
+    "listen": "Listen to pronunciation",
+    "addFavorite": "Add to favorites",
+    "removeFavorite": "Remove from favorites",
+    "emptyFavorites": "No favorites yet. Tap the ☆ star on an expression to add it."
   },
   "daily": {
     "title": "Daily Life",

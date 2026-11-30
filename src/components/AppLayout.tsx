@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { Suspense, useEffect } from "react";
 import { Link, Navigate, Outlet, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import logo from "../assets/logo-mark.png";
@@ -83,7 +83,15 @@ const AppLayout = () => {
       {/* Contenu */}
       <div className="flex-1 md:pl-64">
         <main className="mx-auto w-full max-w-5xl px-4 pt-6 pb-28 md:px-10 md:pt-10 md:pb-12">
-          <Outlet />
+          <Suspense
+            fallback={
+              <div className="py-20 text-center">
+                <div className="mx-auto h-8 w-8 animate-spin rounded-full border-4 border-slate-200 border-t-brand dark:border-slate-700 dark:border-t-brand-light" />
+              </div>
+            }
+          >
+            <Outlet />
+          </Suspense>
           <div className="mt-10 md:hidden">
             <Footer />
           </div>

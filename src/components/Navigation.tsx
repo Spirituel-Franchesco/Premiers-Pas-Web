@@ -1,4 +1,4 @@
-import React from "react";
+import React, { lazy } from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import AppLayout from "./AppLayout";
 import SplashScreen from "../pages/SplashScreen";
@@ -10,7 +10,8 @@ import TransportScreen from "../pages/TransportScreen";
 import HealthScreen from "../pages/HealthScreen";
 import GuidesScreen from "../pages/GuidesScreen";
 import SettingsScreen from "../pages/SettingsScreen";
-import VocabularyScreen from "../pages/VocabularyScreen";
+// Chargé à la demande : Firebase n'est téléchargé que si on ouvre Vocabulaire
+const VocabularyScreen = lazy(() => import("../pages/VocabularyScreen"));
 import AdminStepsScreen from "../pages/AdminStepsScreen";
 
 export const Navigation: React.FC = () => {

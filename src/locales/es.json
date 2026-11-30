@@ -165,7 +165,24 @@
     "title": "Vocabulario quebequense",
     "search": "Buscar una expresión...",
     "empty": "No se encontró ninguna expresión",
-    "favorites": "Mis favoritos"
+    "favorites": "Mis favoritos",
+    "categories": {
+      "all": "Todo",
+      "expressions": "Expresiones",
+      "transport": "Transporte",
+      "nourriture": "Comida",
+      "quotidien": "Vida diaria",
+      "emotions": "Emociones"
+    },
+    "loading": "Cargando expresiones...",
+    "error": "No se pudieron cargar las expresiones. Verifica tu conexión e inténtalo de nuevo.",
+    "retry": "Reintentar",
+    "count_one": "{{count}} expresión",
+    "count_other": "{{count}} expresiones",
+    "listen": "Escuchar la pronunciación",
+    "addFavorite": "Añadir a favoritos",
+    "removeFavorite": "Quitar de favoritos",
+    "emptyFavorites": "Aún no tienes favoritos. Toca la estrella ☆ de una expresión para añadirla."
   },
   "daily": {
     "title": "Vida Cotidiana",
