@@ -1,0 +1,8 @@
+# Configuration Netlify pour Premiers Pas Web (Vite + React Router)
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 demande Node 20.19+ ou 22.12+
+  NODE_VERSION = "22"
