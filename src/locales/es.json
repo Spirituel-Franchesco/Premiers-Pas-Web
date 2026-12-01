@@ -136,7 +136,27 @@
       "warm": "Camiseta, shorts o vestido ligero, gafas de sol"
     },
     "loading": "Cargando...",
-    "error": "No se puede cargar el clima"
+    "error": "No se puede cargar el clima",
+    "feelsLike": "Sensación",
+    "wind": "Viento",
+    "forecast": "Pronóstico de 5 días",
+    "today": "Hoy",
+    "retry": "Reintentar",
+    "basedOnFeelsLike": "Consejos según la sensación térmica ({{temp}}°C).",
+    "currentSeason": "Ahora mismo",
+    "conditions": {
+      "clear": "Despejado",
+      "partly": "Parcialmente nublado",
+      "cloudy": "Nublado",
+      "fog": "Niebla",
+      "drizzle": "Llovizna",
+      "rain": "Lluvia",
+      "freezingRain": "Lluvia helada",
+      "snow": "Nieve",
+      "showers": "Chubascos",
+      "snowShowers": "Chubascos de nieve",
+      "storm": "Tormenta"
+    }
   },
   "health": {
     "title": "Salud",

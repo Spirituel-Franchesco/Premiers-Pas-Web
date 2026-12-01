@@ -136,7 +136,27 @@
       "warm": "T-shirt, shorts or light dress, sunglasses"
     },
     "loading": "Loading...",
-    "error": "Unable to load weather"
+    "error": "Unable to load weather",
+    "feelsLike": "Feels like",
+    "wind": "Wind",
+    "forecast": "5-day forecast",
+    "today": "Today",
+    "retry": "Try again",
+    "basedOnFeelsLike": "Tips based on the feels-like temperature ({{temp}}°C).",
+    "currentSeason": "Right now",
+    "conditions": {
+      "clear": "Clear sky",
+      "partly": "Partly cloudy",
+      "cloudy": "Cloudy",
+      "fog": "Fog",
+      "drizzle": "Drizzle",
+      "rain": "Rain",
+      "freezingRain": "Freezing rain",
+      "snow": "Snow",
+      "showers": "Showers",
+      "snowShowers": "Snow showers",
+      "storm": "Thunderstorm"
+    }
   },
   "health": {
     "title": "Health",

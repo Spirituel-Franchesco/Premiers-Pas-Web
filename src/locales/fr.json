@@ -136,7 +136,27 @@
       "warm": "T-shirt, shorts ou robe légère, lunettes de soleil"
     },
     "loading": "Chargement...",
-    "error": "Impossible de charger la météo"
+    "error": "Impossible de charger la météo",
+    "feelsLike": "Ressenti",
+    "wind": "Vent",
+    "forecast": "Prévisions sur 5 jours",
+    "today": "Auj.",
+    "retry": "Réessayer",
+    "basedOnFeelsLike": "Conseils basés sur la température ressentie ({{temp}}°C).",
+    "currentSeason": "En ce moment",
+    "conditions": {
+      "clear": "Ciel dégagé",
+      "partly": "Partiellement nuageux",
+      "cloudy": "Nuageux",
+      "fog": "Brouillard",
+      "drizzle": "Bruine",
+      "rain": "Pluie",
+      "freezingRain": "Pluie verglaçante",
+      "snow": "Neige",
+      "showers": "Averses",
+      "snowShowers": "Averses de neige",
+      "storm": "Orage"
+    }
   },
   "health": {
     "title": "Santé",
