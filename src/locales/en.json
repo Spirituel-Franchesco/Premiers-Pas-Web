@@ -258,7 +258,7 @@
       "description": "Premiers Pas is an app designed to help newcomers to Quebec easily integrate into their new life.",
       "point1": "The app is available in French, English and Spanish",
       "point2": "All information is adapted to your city",
-      "point3": "No connection required for some features",
+      "point3": "Works on phone, tablet and computer",
       "point4": "Your preferences are saved automatically"
     },
     "navigation": {
@@ -324,7 +324,8 @@
       "point2": "City: change your city to adapt the information",
       "point3": "Theme: enable dark mode for a better night experience",
       "point4": "Your preferences are saved automatically"
-    }
+    },
+    "openModule": "Open the module"
   },
   "nav": {
     "home": "Home",
