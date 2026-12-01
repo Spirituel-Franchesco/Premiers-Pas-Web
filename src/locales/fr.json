@@ -46,30 +46,33 @@
     "steps": {
       "nas": {
         "title": "Numéro d'assurance sociale (NAS)",
-        "description": "À faire dans les 3 premiers jours. Rendez-vous à Service Canada.",
+        "description": "Obligatoire pour travailler au Canada. Faites la demande dès votre arrivée, en ligne (le plus rapide) ou dans un Centre Service Canada.",
         "link": "https://www.canada.ca/fr/emploi-developpement-social/services/numero-assurance-sociale.html"
       },
       "ramq": {
         "title": "Carte d'assurance maladie (RAMQ)",
-        "description": "Délai de carence de 3 mois. Inscrivez-vous dès votre arrivée.",
-        "link": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie"
+        "description": "Inscrivez-vous dès votre arrivée : si vous venez de l'étranger, la couverture commence après un délai de carence pouvant aller jusqu'à 3 mois (sauf pour certains pays ayant une entente avec le Québec).",
+        "link": "https://www.ramq.gouv.qc.ca/"
       },
       "bank": {
         "title": "Ouverture de compte bancaire",
-        "description": "Ouvrez un compte dans une banque canadienne (TD, RBC, Desjardins...)",
+        "description": "Ouvrez un compte dans une banque ou une caisse canadienne (TD, RBC, Desjardins...) pour recevoir votre salaire et payer vos factures.",
         "link": "https://cba.ca/article/services-bancaires-pour-nouveaux-arrivants-au-canada"
       },
       "license": {
         "title": "Permis de conduire québécois",
-        "description": "Échangez votre permis étranger à la SAAQ dans les 6 mois.",
+        "description": "Votre permis étranger est valide 6 mois après votre installation. Selon le pays qui l'a délivré, vous pourrez l'échanger à la SAAQ ou devrez passer des examens.",
         "link": "https://saaq.gouv.qc.ca/touristes-nouveaux-arrivants/nouveaux-arrivants/faire-reconnaitre-permis-conduire"
       },
       "housing": {
-        "title": "Inscription au bail de logement",
-        "description": "Trouvez un logement adapté à vos besoins au Québec.",
+        "title": "Trouver un logement",
+        "description": "Chercher un logement, signer un bail et connaître vos droits de locataire au Québec.",
         "link": "https://www.quebec.ca/immigration/installer-integrer"
       }
-    }
+    },
+    "officialSite": "Site officiel",
+    "markDone": "Marquer comme complétée",
+    "markUndone": "Marquer comme non complétée"
   },
   "transport": {
     "title": "Transport",

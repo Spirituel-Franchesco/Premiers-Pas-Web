@@ -46,30 +46,33 @@
     "steps": {
       "nas": {
         "title": "Social Insurance Number (SIN)",
-        "description": "Must be done within the first 3 days. Visit Service Canada.",
+        "description": "Required to work in Canada. Apply as soon as you arrive, online (fastest) or at a Service Canada Centre.",
         "link": "https://www.canada.ca/en/employment-social-development/services/sin.html"
       },
       "ramq": {
         "title": "Health Insurance Card (RAMQ)",
-        "description": "3-month waiting period. Register as soon as you arrive.",
-        "link": "https://www.ramq.gouv.qc.ca/en/citizens/health-insurance"
+        "description": "Register as soon as you arrive: if you come from abroad, coverage starts after a waiting period of up to 3 months (except for some countries that have an agreement with Quebec).",
+        "link": "https://www.ramq.gouv.qc.ca/en"
       },
       "bank": {
         "title": "Open a Bank Account",
-        "description": "Open an account at a Canadian bank (TD, RBC, Desjardins...)",
+        "description": "Open an account at a Canadian bank or credit union (TD, RBC, Desjardins...) to receive your pay and pay your bills.",
         "link": "https://cba.ca/article/services-bancaires-pour-nouveaux-arrivants-au-canada"
       },
       "license": {
         "title": "Quebec Driver's License",
-        "description": "Exchange your foreign license at SAAQ within 6 months.",
+        "description": "Your foreign licence is valid for 6 months after you settle. Depending on the country that issued it, you can exchange it at the SAAQ or will need to take exams.",
         "link": "https://saaq.gouv.qc.ca/touristes-nouveaux-arrivants/nouveaux-arrivants/faire-reconnaitre-permis-conduire"
       },
       "housing": {
-        "title": "Housing Lease Registration",
-        "description": "Find housing that suits your needs in Quebec.",
+        "title": "Find Housing",
+        "description": "Search for housing, sign a lease and learn your rights as a tenant in Quebec.",
         "link": "https://www.quebec.ca/immigration/installer-integrer"
       }
-    }
+    },
+    "officialSite": "Official website",
+    "markDone": "Mark as completed",
+    "markUndone": "Mark as not completed"
   },
   "transport": {
     "title": "Transport",

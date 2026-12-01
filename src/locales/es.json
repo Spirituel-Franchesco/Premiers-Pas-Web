@@ -46,30 +46,33 @@
     "steps": {
       "nas": {
         "title": "Número de Seguro Social (NAS)",
-        "description": "Debe hacerse en los primeros 3 días. Visita Service Canada.",
+        "description": "Obligatorio para trabajar en Canadá. Solicítalo al llegar, en línea (lo más rápido) o en un Centro de Service Canada.",
         "link": "https://www.canada.ca/fr/emploi-developpement-social/services/numero-assurance-sociale.html"
       },
       "ramq": {
         "title": "Tarjeta de seguro médico (RAMQ)",
-        "description": "Período de espera de 3 meses. Regístrate al llegar.",
-        "link": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie"
+        "description": "Inscríbete al llegar: si vienes del extranjero, la cobertura empieza tras un período de espera de hasta 3 meses (salvo para algunos países con un acuerdo con Quebec).",
+        "link": "https://www.ramq.gouv.qc.ca/"
       },
       "bank": {
         "title": "Apertura de cuenta bancaria",
-        "description": "Abre una cuenta en un banco canadiense (TD, RBC, Desjardins...)",
+        "description": "Abre una cuenta en un banco o caja canadiense (TD, RBC, Desjardins...) para recibir tu salario y pagar tus facturas.",
         "link": "https://cba.ca/article/services-bancaires-pour-nouveaux-arrivants-au-canada"
       },
       "license": {
         "title": "Licencia de conducir de Quebec",
-        "description": "Canjea tu licencia extranjera en la SAAQ en 6 meses.",
+        "description": "Tu licencia extranjera es válida 6 meses después de instalarte. Según el país que la emitió, podrás canjearla en la SAAQ o tendrás que presentar exámenes.",
         "link": "https://saaq.gouv.qc.ca/touristes-nouveaux-arrivants/nouveaux-arrivants/faire-reconnaitre-permis-conduire"
       },
       "housing": {
-        "title": "Inscripción en contrato de vivienda",
-        "description": "Encuentra una vivienda adaptada a tus necesidades en Quebec.",
+        "title": "Encontrar vivienda",
+        "description": "Buscar vivienda, firmar un contrato de alquiler y conocer tus derechos como inquilino en Quebec.",
         "link": "https://www.quebec.ca/immigration/installer-integrer"
       }
-    }
+    },
+    "officialSite": "Sitio oficial",
+    "markDone": "Marcar como completado",
+    "markUndone": "Marcar como no completado"
   },
   "transport": {
     "title": "Transporte",
