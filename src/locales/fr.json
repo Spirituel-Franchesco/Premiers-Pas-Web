@@ -113,7 +113,8 @@
       "permissionMsg": "Activez la localisation pour trouver les arrêts proches."
     },
     "faresNote": "Les tarifs changent chaque année le 1er juillet. Tarifs réduits et détails sur le site du réseau :",
-    "retry": "Réessayer"
+    "retry": "Réessayer",
+    "fare_monthly_reduced": "Mensuel réduit"
   },
   "climate": {
     "title": "Climat & Météo",

@@ -113,7 +113,8 @@
       "permissionMsg": "Activa la ubicación para encontrar paradas cercanas."
     },
     "faresNote": "Las tarifas cambian cada año el 1 de julio. Tarifas reducidas y detalles en el sitio de la red:",
-    "retry": "Reintentar"
+    "retry": "Reintentar",
+    "fare_monthly_reduced": "Mensual reducido"
   },
   "climate": {
     "title": "Clima & Tiempo",

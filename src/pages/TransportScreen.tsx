@@ -19,6 +19,16 @@ const ITINERARY_URL = "https://www.google.com/maps/dir/?api=1&travelmode=transit
 
 type Status = "loading" | "ready" | "error";
 
+// Les tarifs sont saisis en texte dans Firestore ("4.00$", "3,85 $"...).
+// On en extrait le montant pour l'afficher au format de la langue choisie
+// (fr : 3,85 $ · en : $3.85). Pas de montant (ex. "—") → ligne masquée.
+const formatFare = (value: string | undefined, lang: string): string | null => {
+  const match = value?.replace(/\s/g, "").match(/\d+(?:[.,]\d{1,2})?/);
+  if (!match) return null;
+  const amount = Number(match[0].replace(",", "."));
+  return new Intl.NumberFormat(`${lang}-CA`, { style: "currency", currency: "CAD", currencyDisplay: "narrowSymbol" }).format(amount);
+};
+
 const cache: Partial<Record<CityCode, TransportInfo>> = {};
 
 const Card = ({ title, children, className = "" }: { title: string; children: ReactNode; className?: string }) => (
@@ -104,10 +114,17 @@ const TransportScreen = () => {
           <Card title={`💳 ${t("transport.fares")}`}>
             <dl className="divide-y divide-slate-100 dark:divide-slate-800">
               {[
-                { emoji: "🧑", label: t("transport.fare_adult"), value: data.fare_adult },
-                { emoji: "🎓", label: t("transport.fare_reduced"), value: data.fare_reduced },
-                { emoji: "📅", label: t("transport.fare_monthly"), value: data.fare_monthly },
-              ].map((row) => (
+                { emoji: "🧑", label: t("transport.fare_adult"), value: formatFare(data.fare_adult, i18n.language) },
+                { emoji: "🎓", label: t("transport.fare_reduced"), value: formatFare(data.fare_reduced, i18n.language) },
+                { emoji: "📅", label: t("transport.fare_monthly"), value: formatFare(data.fare_monthly, i18n.language) },
+                {
+                  emoji: "🎟️",
+                  label: t("transport.fare_monthly_reduced"),
+                  value: formatFare(data.fare_monthly_reduced, i18n.language),
+                },
+              ]
+                .filter((row) => row.value)
+                .map((row) => (
                 <div key={row.label} className="flex items-center justify-between py-3">
                   <dt className="text-slate-600 dark:text-slate-300">
                     {row.emoji} {row.label}

@@ -113,7 +113,8 @@
       "permissionMsg": "Enable location to find nearby stops."
     },
     "faresNote": "Fares change every year on July 1. Reduced fares and details on the network's website:",
-    "retry": "Try again"
+    "retry": "Try again",
+    "fare_monthly_reduced": "Reduced monthly"
   },
   "climate": {
     "title": "Climate & Weather",

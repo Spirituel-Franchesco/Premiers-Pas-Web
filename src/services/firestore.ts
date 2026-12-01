@@ -64,6 +64,7 @@ export type TransportInfo = Record<string, string | undefined> & {
   fare_adult: string;
   fare_reduced: string;
   fare_monthly: string;
+  fare_monthly_reduced?: string;
 };
 
 export const getTransportData = async (city: CityCode): Promise<TransportInfo> => {
