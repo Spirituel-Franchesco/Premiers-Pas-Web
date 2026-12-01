@@ -7,7 +7,7 @@ import HomeScreen from "../pages/HomeScreen";
 import ClimateScreen from "../pages/ClimateScreen";
 const DailyLifeScreen = lazy(() => import("../pages/DailyLifeScreen"));
 const TransportScreen = lazy(() => import("../pages/TransportScreen"));
-import HealthScreen from "../pages/HealthScreen";
+const HealthScreen = lazy(() => import("../pages/HealthScreen"));
 import GuidesScreen from "../pages/GuidesScreen";
 import SettingsScreen from "../pages/SettingsScreen";
 // Chargé à la demande : Firebase n'est téléchargé que si on ouvre Vocabulaire

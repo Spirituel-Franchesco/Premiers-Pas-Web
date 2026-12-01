@@ -186,7 +186,17 @@
     "locationError": "No se puede obtener tu ubicación",
     "locationPermission": "Permiso de ubicación denegado",
     "loading": "Cargando...",
-    "error": "No se pueden cargar los datos"
+    "error": "No se pueden cargar los datos",
+    "emergencyTitle": "Emergencia",
+    "emergencyDesc": "Ante un peligro inmediato para la vida o la salud, llama al 911.",
+    "call911": "Llamar al 911",
+    "options811": "El 811 ofrece tres servicios gratuitos:",
+    "opt1": "Opción 1 — Info-Santé: hablar con una enfermera sobre un problema de salud no urgente, las 24 horas.",
+    "opt2": "Opción 2 — Info-Social: hablar con un profesional sobre un problema psicosocial o de salud mental, las 24 horas.",
+    "opt3": "Opción 3 — Punto de acceso a la atención primaria (GAP): para personas sin médico de familia.",
+    "gapOnline": "Solicitud en línea al GAP",
+    "findCare": "Encontrar atención cerca de mí",
+    "retry": "Reintentar"
   },
   "vocabulary": {
     "title": "Vocabulario quebequense",

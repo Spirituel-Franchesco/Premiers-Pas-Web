@@ -67,6 +67,18 @@ export type TransportInfo = Record<string, string | undefined> & {
   fare_monthly_reduced?: string;
 };
 
+// cities/{ville}/health/info : RAMQ (délai, téléphone, site, conseils ramq_tip{1..3}_{langue})
+export type HealthInfo = Record<string, string | undefined> & {
+  ramq_phone: string;
+  ramq_website: string;
+};
+
+export const getHealthData = async (city: CityCode): Promise<HealthInfo> => {
+  const snapshot = await getDocFromServer(doc(db, "cities", city, "health", "info"));
+  if (!snapshot.exists()) throw new Error(`Aucune donnée santé pour ${city}`);
+  return cleanFields(snapshot.data()) as HealthInfo;
+};
+
 export const getTransportData = async (city: CityCode): Promise<TransportInfo> => {
   const snapshot = await getDocFromServer(doc(db, "cities", city, "transport", "info"));
   if (!snapshot.exists()) throw new Error(`Aucune donnée transport pour ${city}`);

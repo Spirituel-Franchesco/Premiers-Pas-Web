@@ -186,7 +186,17 @@
     "locationError": "Unable to get your location",
     "locationPermission": "Location permission denied",
     "loading": "Loading...",
-    "error": "Unable to load data"
+    "error": "Unable to load data",
+    "emergencyTitle": "Emergency",
+    "emergencyDesc": "If there is an immediate danger to life or health, call 911.",
+    "call911": "Call 911",
+    "options811": "811 offers three free services:",
+    "opt1": "Option 1 — Info-Santé: talk to a nurse about a non-urgent health problem, 24/7.",
+    "opt2": "Option 2 — Info-Social: talk to a professional about a psychosocial or mental health problem, 24/7.",
+    "opt3": "Option 3 — Primary care access point (GAP): for people without a family doctor.",
+    "gapOnline": "Apply online to the GAP",
+    "findCare": "Find care near me",
+    "retry": "Try again"
   },
   "vocabulary": {
     "title": "Quebec vocabulary",
