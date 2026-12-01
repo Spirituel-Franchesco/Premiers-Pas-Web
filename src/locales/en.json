@@ -220,7 +220,8 @@
     "nearCity": "Results around {{city}}",
     "locationError": "Location unavailable: searching around {{city}}.",
     "placesError": "Could not load places. Check your connection and try again.",
-    "retry": "Try again"
+    "retry": "Try again",
+    "locationDenied": "Location access denied: allow it in your browser settings. Meanwhile, searching around {{city}}."
   },
   "settings": {
     "title": "Settings",

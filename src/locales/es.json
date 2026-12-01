@@ -220,7 +220,8 @@
     "nearCity": "Resultados cerca de {{city}}",
     "locationError": "Ubicación no disponible: buscando cerca de {{city}}.",
     "placesError": "No se pudieron cargar los lugares. Verifica tu conexión e inténtalo de nuevo.",
-    "retry": "Reintentar"
+    "retry": "Reintentar",
+    "locationDenied": "Acceso a la ubicación denegado: permítelo en los ajustes de tu navegador. Mientras tanto, buscamos cerca de {{city}}."
   },
   "settings": {
     "title": "Ajustes",

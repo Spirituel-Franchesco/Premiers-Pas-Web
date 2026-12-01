@@ -220,7 +220,8 @@
     "nearCity": "Résultats autour de {{city}}",
     "locationError": "Position indisponible : on cherche autour de {{city}}.",
     "placesError": "Impossible de charger les lieux. Vérifie ta connexion et réessaie.",
-    "retry": "Réessayer"
+    "retry": "Réessayer",
+    "locationDenied": "Accès à ta position refusé : autorise-le dans les réglages de ton navigateur. En attendant, on cherche autour de {{city}}."
   },
   "settings": {
     "title": "Réglages",

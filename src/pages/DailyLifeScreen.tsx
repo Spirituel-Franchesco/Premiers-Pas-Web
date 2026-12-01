@@ -17,7 +17,7 @@ const SERVICES = [
 
 type Lang = "fr" | "en" | "es";
 type Coords = { lat: number; lng: number };
-type LocationState = "idle" | "locating" | "ready" | "error";
+type LocationState = "idle" | "locating" | "ready" | "denied" | "error";
 type Status = "loading" | "ready" | "error";
 
 // Lieux gardés en mémoire par ville : revenir sur la page ne refait pas l'appel.
@@ -76,8 +76,9 @@ const DailyLifeScreen = () => {
         setCoords({ lat: pos.coords.latitude, lng: pos.coords.longitude });
         setLocationState("ready");
       },
-      () => setLocationState("error"),
-      { enableHighAccuracy: false, timeout: 10000, maximumAge: 5 * 60 * 1000 },
+      // Code 1 = permission refusée (navigateur ou réglages du téléphone)
+      (err) => setLocationState(err.code === err.PERMISSION_DENIED ? "denied" : "error"),
+      { enableHighAccuracy: false, timeout: 20000, maximumAge: 5 * 60 * 1000 },
     );
   };
 
@@ -117,8 +118,10 @@ const DailyLifeScreen = () => {
         <p className="mb-4 px-1 text-sm text-slate-500 dark:text-slate-400">
           {locationState === "ready"
             ? `📍 ${t("daily.nearMe")}`
-            : locationState === "error"
-              ? t("daily.locationError", { city: cityName })
+            : locationState === "denied"
+              ? t("daily.locationDenied", { city: cityName })
+              : locationState === "error"
+                ? t("daily.locationError", { city: cityName })
               : t("daily.nearCity", { city: cityName })}
         </p>
 
