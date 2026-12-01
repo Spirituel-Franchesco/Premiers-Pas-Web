@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import Header from "../components/Header";
+import LocationStatus from "../components/LocationStatus";
+import { mapsSearchUrl, nearbySearchUrl, useGeolocation } from "../hooks/useGeolocation";
 import { PLACE_PHOTOS } from "../data/placePhotos";
 import { usePreferences } from "../context/usePreferences";
 import { getPlacesData, type Place } from "../services/firestore";
@@ -16,16 +18,11 @@ const SERVICES = [
 ] as const;
 
 type Lang = "fr" | "en" | "es";
-type Coords = { lat: number; lng: number };
-type LocationState = "idle" | "locating" | "ready" | "denied" | "error";
 type Status = "loading" | "ready" | "error";
 
 // Lieux gardés en mémoire par ville : revenir sur la page ne refait pas l'appel.
 // (La ville ne change que dans Réglages, donc la page est remontée à chaque changement.)
 const cache: Partial<Record<CityCode, Place[]>> = {};
-
-const mapsSearchUrl = (query: string) =>
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 
 const DailyLifeScreen = () => {
   const { t, i18n } = useTranslation();
@@ -37,8 +34,7 @@ const DailyLifeScreen = () => {
   const [places, setPlaces] = useState<Place[]>(cache[city] ?? []);
   const [status, setStatus] = useState<Status>(cache[city] ? "ready" : "loading");
   const [attempt, setAttempt] = useState(0);
-  const [coords, setCoords] = useState<Coords | null>(null);
-  const [locationState, setLocationState] = useState<LocationState>("idle");
+  const { coords, state: locationState, request: requestLocation } = useGeolocation();
 
   useEffect(() => {
     if (cache[city]) return;
@@ -64,31 +60,6 @@ const DailyLifeScreen = () => {
     setAttempt((n) => n + 1);
   };
 
-  // La position n'est demandée que si l'utilisateur clique (pas au chargement).
-  const requestLocation = () => {
-    if (!navigator.geolocation) {
-      setLocationState("error");
-      return;
-    }
-    setLocationState("locating");
-    navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        setCoords({ lat: pos.coords.latitude, lng: pos.coords.longitude });
-        setLocationState("ready");
-      },
-      // Code 1 = permission refusée (navigateur ou réglages du téléphone)
-      (err) => setLocationState(err.code === err.PERMISSION_DENIED ? "denied" : "error"),
-      { enableHighAccuracy: false, timeout: 20000, maximumAge: 5 * 60 * 1000 },
-    );
-  };
-
-  // Avec la position : recherche centrée sur l'utilisateur (comme sur mobile).
-  // Sans : recherche dans la ville choisie, pour que les boutons marchent toujours.
-  const serviceUrl = (query: string) =>
-    coords
-      ? `https://www.google.com/maps/search/${encodeURIComponent(query)}/@${coords.lat},${coords.lng},15z`
-      : mapsSearchUrl(`${query} ${cityName}`);
-
   const nameOf = (p: Place) => p[`name_${lang}`] || p.name_fr;
   const descriptionOf = (p: Place) => p[`description_${lang}`] || p.description_fr || "";
 
@@ -102,34 +73,14 @@ const DailyLifeScreen = () => {
 
       {/* Services à proximité */}
       <section className="mb-10">
-        <div className="mb-1 flex flex-wrap items-center justify-between gap-2 px-1">
-          <h2 className="font-display text-lg font-semibold">{t("daily.services")}</h2>
-          {locationState !== "ready" && (
-            <button
-              type="button"
-              onClick={requestLocation}
-              disabled={locationState === "locating"}
-              className="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-sm font-medium text-brand transition hover:bg-brand/20 disabled:opacity-60 dark:bg-brand-light/15 dark:text-brand-light"
-            >
-              📍 {locationState === "locating" ? t("daily.locating") : t("daily.useLocation")}
-            </button>
-          )}
-        </div>
-        <p className="mb-4 px-1 text-sm text-slate-500 dark:text-slate-400">
-          {locationState === "ready"
-            ? `📍 ${t("daily.nearMe")}`
-            : locationState === "denied"
-              ? t("daily.locationDenied", { city: cityName })
-              : locationState === "error"
-                ? t("daily.locationError", { city: cityName })
-              : t("daily.nearCity", { city: cityName })}
-        </p>
+        <h2 className="mb-2 px-1 font-display text-lg font-semibold">{t("daily.services")}</h2>
+        <LocationStatus state={locationState} cityName={cityName} onRequest={requestLocation} />
 
         <div className="grid grid-cols-5 gap-2 sm:gap-3">
           {SERVICES.map((service) => (
             <a
               key={service.key}
-              href={serviceUrl(service.query)}
+              href={nearbySearchUrl(service.query, coords, cityName)}
               target="_blank"
               rel="noopener noreferrer"
               className="flex flex-col items-center gap-1.5 rounded-2xl border border-slate-200/70 bg-white px-1 py-3 text-center sm:gap-2 sm:px-2 sm:py-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"

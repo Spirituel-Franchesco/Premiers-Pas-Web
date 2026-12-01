@@ -100,17 +100,20 @@
     },
     "itinerary": {
       "title": "Planificar un itinerario",
-      "open": "Abrir en Google Maps"
+      "open": "Abrir en Google Maps",
+      "desc": "Planifica tu trayecto en transporte público con Google Maps: líneas, transbordos y horarios."
     },
     "stations": {
       "title": "Estaciones y paradas",
       "locating": "Localizando...",
       "error": "No se puede obtener tu ubicación",
-      "open": "Ver paradas oficiales",
+      "open": "Ver las paradas en Google Maps",
       "permission": "Permiso de ubicación denegado",
       "permissionTitle": "Permiso denegado",
       "permissionMsg": "Activa la ubicación para encontrar paradas cercanas."
-    }
+    },
+    "faresNote": "Las tarifas cambian cada año el 1 de julio. Tarifas reducidas y detalles en el sitio de la red:",
+    "retry": "Reintentar"
   },
   "climate": {
     "title": "Clima & Tiempo",

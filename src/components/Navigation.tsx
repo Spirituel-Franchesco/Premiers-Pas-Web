@@ -6,7 +6,7 @@ import OnboardingScreen from "../pages/OnboardingScreen";
 import HomeScreen from "../pages/HomeScreen";
 import ClimateScreen from "../pages/ClimateScreen";
 const DailyLifeScreen = lazy(() => import("../pages/DailyLifeScreen"));
-import TransportScreen from "../pages/TransportScreen";
+const TransportScreen = lazy(() => import("../pages/TransportScreen"));
 import HealthScreen from "../pages/HealthScreen";
 import GuidesScreen from "../pages/GuidesScreen";
 import SettingsScreen from "../pages/SettingsScreen";

@@ -100,17 +100,20 @@
     },
     "itinerary": {
       "title": "Plan an itinerary",
-      "open": "Open in Google Maps"
+      "open": "Open in Google Maps",
+      "desc": "Plan your public transit trip with Google Maps: routes, transfers and schedules."
     },
     "stations": {
       "title": "Stations and stops",
       "locating": "Locating...",
       "error": "Unable to get your location",
-      "open": "View official stops",
+      "open": "See stops on Google Maps",
       "permission": "Location permission denied",
       "permissionTitle": "Permission denied",
       "permissionMsg": "Enable location to find nearby stops."
-    }
+    },
+    "faresNote": "Fares change every year on July 1. Reduced fares and details on the network's website:",
+    "retry": "Try again"
   },
   "climate": {
     "title": "Climate & Weather",

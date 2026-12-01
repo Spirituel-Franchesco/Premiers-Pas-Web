@@ -33,7 +33,7 @@ const TEMP_COLOR: Record<ClothingCategory, string> = {
   cold: "text-brand dark:text-brand-light",
   cool: "text-brand-light",
   mild: "text-health",
-  warm: "text-accent",
+  warm: "text-sunset",
 };
 
 // Codes météo WMO (utilisés par Open-Meteo) → clé de traduction + emoji

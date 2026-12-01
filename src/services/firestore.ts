@@ -1,6 +1,6 @@
 // Équivalent web de firebaseService.js (mobile). Les autres fonctions
 // (transport, santé...) seront ajoutées avec leurs modules.
-import { collection, getDocsFromServer } from "firebase/firestore";
+import { collection, doc, getDocFromServer, getDocsFromServer } from "firebase/firestore";
 import type { CityCode } from "./storage";
 import { db } from "./firebase";
 
@@ -55,3 +55,19 @@ export const getVocabularyData = () =>
 
 export const getPlacesData = (city: CityCode) =>
   fetchCollection<Place>("cities", city, "places");
+
+// cities/{ville}/transport/info : tarifs, contacts et conseils (tip_{langue}_{1..3})
+export type TransportInfo = Record<string, string | undefined> & {
+  network: string;
+  website: string;
+  phone: string;
+  fare_adult: string;
+  fare_reduced: string;
+  fare_monthly: string;
+};
+
+export const getTransportData = async (city: CityCode): Promise<TransportInfo> => {
+  const snapshot = await getDocFromServer(doc(db, "cities", city, "transport", "info"));
+  if (!snapshot.exists()) throw new Error(`Aucune donnée transport pour ${city}`);
+  return cleanFields(snapshot.data()) as TransportInfo;
+};
