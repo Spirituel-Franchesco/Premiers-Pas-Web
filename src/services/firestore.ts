@@ -1,6 +1,7 @@
 // Équivalent web de firebaseService.js (mobile). Les autres fonctions
-// (transport, santé, lieux...) seront ajoutées avec leurs modules.
+// (transport, santé...) seront ajoutées avec leurs modules.
 import { collection, getDocsFromServer } from "firebase/firestore";
+import type { CityCode } from "./storage";
 import { db } from "./firebase";
 
 export interface Expression {
@@ -16,15 +17,19 @@ export interface Expression {
   example_es?: string;
 }
 
-// getDocsFromServer (et non getDocs) : si Firestore est injoignable ou refuse
-// l'accès, getDocs renvoie un cache local VIDE sans erreur. Ici on veut l'erreur
-// pour afficher « Réessayer » au lieu de « Aucune expression trouvée ».
-export const getVocabularyData = async (): Promise<Expression[]> => {
-  const snapshot = await getDocsFromServer(
-    collection(db, "vocabulary", "expressions", "items"),
-  );
-  return snapshot.docs.map((doc) => ({ id: doc.id, ...cleanFields(doc.data()) }) as Expression);
-};
+export interface Place {
+  id: string;
+  name_fr: string;
+  name_en?: string;
+  name_es?: string;
+  description_fr?: string;
+  description_en?: string;
+  description_es?: string;
+  emoji?: string;
+  image?: string;
+  maps_query: string;
+  category?: string;
+}
 
 // Protège contre les petites erreurs de saisie dans la console Firebase :
 // espaces ou retours à la ligne en trop dans les noms de champs ("category  ")
@@ -36,3 +41,17 @@ const cleanFields = (data: Record<string, unknown>) =>
       typeof value === "string" ? value.trim() : value,
     ]),
   );
+
+// getDocsFromServer (et non getDocs) : si Firestore est injoignable ou refuse
+// l'accès, getDocs renvoie un cache local VIDE sans erreur. Ici on veut l'erreur
+// pour afficher « Réessayer » au lieu d'une liste vide.
+const fetchCollection = async <T,>(path: string, ...segments: string[]): Promise<T[]> => {
+  const snapshot = await getDocsFromServer(collection(db, path, ...segments));
+  return snapshot.docs.map((doc) => ({ id: doc.id, ...cleanFields(doc.data()) }) as T);
+};
+
+export const getVocabularyData = () =>
+  fetchCollection<Expression>("vocabulary", "expressions", "items");
+
+export const getPlacesData = (city: CityCode) =>
+  fetchCollection<Place>("cities", city, "places");

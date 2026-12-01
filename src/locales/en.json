@@ -193,7 +193,14 @@
     "restaurant": "Restaurant",
     "leisure": "Leisure",
     "historical": "Places to Discover",
-    "openMaps": "View on Google Maps"
+    "openMaps": "View on Google Maps",
+    "useLocation": "Use my location",
+    "locating": "Locating...",
+    "nearMe": "Results around your location",
+    "nearCity": "Results around {{city}}",
+    "locationError": "Location unavailable: searching around {{city}}.",
+    "placesError": "Could not load places. Check your connection and try again.",
+    "retry": "Try again"
   },
   "settings": {
     "title": "Settings",

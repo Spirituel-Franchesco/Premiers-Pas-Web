@@ -193,7 +193,14 @@
     "restaurant": "Restaurante",
     "leisure": "Ocio",
     "historical": "Lugares por descubrir",
-    "openMaps": "Ver en Google Maps"
+    "openMaps": "Ver en Google Maps",
+    "useLocation": "Usar mi ubicación",
+    "locating": "Obteniendo ubicación...",
+    "nearMe": "Resultados cerca de tu ubicación",
+    "nearCity": "Resultados cerca de {{city}}",
+    "locationError": "Ubicación no disponible: buscando cerca de {{city}}.",
+    "placesError": "No se pudieron cargar los lugares. Verifica tu conexión e inténtalo de nuevo.",
+    "retry": "Reintentar"
   },
   "settings": {
     "title": "Ajustes",
