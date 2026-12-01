@@ -47,7 +47,7 @@ const SettingsScreen = () => {
 
   const handleRestart = () => {
     resetOnboarding();
-    navigate("/onboarding");
+    navigate("/", { replace: true });
   };
 
   return (

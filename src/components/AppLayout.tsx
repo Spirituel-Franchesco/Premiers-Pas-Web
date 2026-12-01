@@ -33,7 +33,8 @@ const AppLayout = () => {
     window.scrollTo(0, 0);
   }, [pathname]);
 
-  if (!onboardingDone) return <Navigate to="/onboarding" replace />;
+  // Nouvel utilisateur (peu importe l'adresse) : on passe par le splash, qui mène à l'onboarding
+  if (!onboardingDone) return <Navigate to="/" replace />;
 
   return (
     <div className="min-h-dvh md:flex">
